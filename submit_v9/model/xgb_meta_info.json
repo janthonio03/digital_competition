@@ -1,0 +1,80 @@
+{
+  "best_name": "xgb_meta_fast160",
+  "best_score": 0.723678388851449,
+  "raw": 0.7157372200755815,
+  "best_params": {
+    "n_estimators": 160,
+    "max_depth": 3,
+    "learning_rate": 0.06,
+    "subsample": 0.92,
+    "colsample_bytree": 0.92,
+    "reg_lambda": 4.0,
+    "reg_alpha": 0.05,
+    "min_child_weight": 2.0
+  },
+  "weighted": true,
+  "used_parts": [
+    [
+      "base",
+      "cml_svc04"
+    ],
+    [
+      "base",
+      "cml_svc08"
+    ],
+    [
+      "base",
+      "compact_svc06"
+    ],
+    [
+      "base",
+      "pm_svc06"
+    ],
+    [
+      "base",
+      "char_svc"
+    ],
+    [
+      "base",
+      "cml_sgd"
+    ],
+    [
+      "base",
+      "prompt_svc"
+    ],
+    [
+      "base",
+      "compact_nb"
+    ],
+    [
+      "prior",
+      "kw_last_turn"
+    ],
+    [
+      "prior",
+      "kw_last2_turn"
+    ],
+    [
+      "prior",
+      "result_last"
+    ],
+    [
+      "prior",
+      "meta_last"
+    ],
+    [
+      "prior",
+      "turn_only"
+    ],
+    [
+      "prior",
+      "last_ci_dirty"
+    ],
+    [
+      "prior",
+      "hist_kw_last"
+    ]
+  ],
+  "xmeta_dim": 279,
+  "note": "fast meta-XGB using 8 base OOF + 7 prior OOF + struct; template prior skipped."
+}
